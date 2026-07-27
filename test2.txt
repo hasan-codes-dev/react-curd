@@ -1,4 +1,3 @@
- git hub
+git hub
 
-
- insert,add,commit ,push
+insert,add,commit,push
